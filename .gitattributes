@@ -1,0 +1,6 @@
+# Exclude native platform code from language statistics
+windows/ linguist-vendored
+linux/ linguist-vendored
+ios/ linguist-vendored
+android/ linguist-vendored
+macos/ linguist-vendored
